@@ -4,8 +4,8 @@ import './styles.css';
 
 const profile = {
   name: 'UDAY KUMAR B',
-  role: 'Software Engineer',
-  focus: 'Cloud • DevOps • Automation',
+  role: 'Associate Cloud Engineer Intern',
+  focus: 'Cloud Engineering • DevOps • M365 Automation',
   email: 'udaybijinepalli@gmail.com',
   linkedin: 'https://www.linkedin.com/in/udaybiji/',
   github: 'https://github.com/UdaykumarBijinepalli',
@@ -159,6 +159,28 @@ const deploymentProjects = [
       ],
       engineering: 'The pipeline required resolving Jenkins runtime/setup issues, Docker daemon permissions and secure credential handling for registry authentication.',
       result: 'An end-to-end CI/CD practice pipeline connecting source control, image creation, registry publishing and EC2 container deployment.'
+    }
+  }
+  ,
+  {
+    number: '08',
+    type: 'MULTI-CLOUD • COST VISIBILITY • AUTOMATION',
+    title: 'Multi-Cloud Cost Management & Alerting Application',
+    description: 'Built a centralized cost-management workflow that brings Azure billing and usage data together with AWS cost information. Added side-by-side spend views, daily burn-rate tracking and threshold/anomaly notifications to help surface budget changes.',
+    stack: ['Azure Cost Management', 'AWS Cost Explorer', 'EventBridge', 'AWS Lambda', 'Power Automate', 'Webhooks'],
+    flow: ['AZURE + AWS', 'COST INGESTION', 'CENTRAL VIEW', 'THRESHOLD CHECK', 'ALERTS'],
+    visual: 'terraform',
+    details: {
+      architecture: 'The application brings together cost and usage information from Azure subscriptions and AWS billing views. A centralized interface presents spend comparisons and daily burn-rate context, while scheduled automation and webhooks support threshold and anomaly notifications.',
+      implementation: [
+        'Connected Azure Cost Management and AWS Cost Explorer data sources to a centralized cost-management workflow.',
+        'Built side-by-side spend visualization and comparison views across cloud environments.',
+        'Tracked daily burn rates and subscription-level variance.',
+        'Configured scheduled threshold and anomaly alert workflows using automation and webhooks.',
+        'Used AWS EventBridge and Lambda alongside Power Automate in the automation design.'
+      ],
+      engineering: 'The main design focus was consolidating cost signals from two cloud platforms and making budget changes easier to compare and act on through timely alerts.',
+      result: 'A multi-cloud cost visibility and alerting application focused on spend comparison, burn-rate awareness and automated budget notifications.'
     }
   }
 ];
@@ -439,7 +461,7 @@ function App() {
           <HeroSystemVisual />
           <div className="hero-meta">
             <span>BENGALURU, INDIA</span>
-            <span>SOFTWARE ENGINEER</span>
+            <span>ASSOCIATE CLOUD ENGINEER INTERN</span>
             <span>SCROLL TO EXPLORE ↓</span>
           </div>
           <div className="hero-copy">
@@ -457,12 +479,12 @@ function App() {
           <div className="section-kicker"><span>01 — ABOUT</span><span>THE ENGINEER BEHIND THE SYSTEMS</span></div>
           <div className="about-grid">
             <div className="portrait-wrap" data-reveal><div className="portrait-glow" /><img src="/assets/uday-profile.png" alt="Portrait of Uday Kumar B" /><div className="portrait-caption"><span>UDAY KUMAR B</span><span>BENGALURU / IN</span></div></div>
-            <div className="about-copy" data-reveal><span className="mini-label">A LITTLE CONTEXT</span><h2>Curious by default.<br /><em>Hands-on by choice.</em></h2><p>I’m an entry-level Software Engineer focused on cloud-native software, infrastructure automation and DevOps practices. I enjoy taking a system from an idea on a laptop to something repeatable, observable and deployable.</p><div className="about-college"><span>EDUCATION</span><strong>New Horizon College of Engineering</strong><small>B.E. — Information Science and Engineering</small></div><div className="about-stats"><div><strong>8.35</strong><span>CGPA / 10</span></div><div><strong>2021–25</strong><span>B.E. / ISE</span></div><div><strong>3</strong><span>INTERNSHIPS</span></div><div><strong>15+</strong><span>PROJECTS BUILT</span></div></div></div>
+            <div className="about-copy" data-reveal><span className="mini-label">A LITTLE CONTEXT</span><h2>Curious by default.<br /><em>Hands-on by choice.</em></h2><p>I’m an Associate Cloud Engineer Intern at Pronative AI, working across cloud operations, identity and Microsoft 365 administration, workflow automation, IT operations and QA. My earlier internships at KODS Technologies, Visionet Systems and IBM built my foundation in DevOps, CloudOps and cybersecurity.</p><div className="about-college"><span>EDUCATION</span><strong>New Horizon College of Engineering</strong><small>B.E. — Information Science and Engineering</small></div><div className="about-stats"><div><strong>8.35</strong><span>CGPA / 10</span></div><div><strong>2021–25</strong><span>B.E. / ISE</span></div><div><strong>4</strong><span>INTERNSHIPS</span></div><div><strong>14</strong><span>PROJECTS BUILT</span></div></div></div>
           </div>
         </section>
 
         <section className="experience-section" id="experience">
-          <div className="section-heading section-heading--split"><div><span className="section-number">02</span><span className="section-name">ENGINEERING JOURNEY</span></div><p>A progression from security fundamentals → cloud operations → DevOps automation.</p></div>
+          <div className="section-heading section-heading--split"><div><span className="section-number">02</span><span className="section-name">ENGINEERING JOURNEY</span></div><p>A progression from cybersecurity fundamentals → CloudOps → DevOps → cloud engineering and automation.</p></div>
           <div className="timeline">
             {experiences.map((item, idx) => <article className="timeline-item" key={item.company} data-reveal><div className="timeline-year">{item.year}</div><div className="timeline-dot" /><div className="timeline-body"><span>{String(idx + 1).padStart(2, '0')}</span><h3>{item.role}</h3><h4>{item.company}</h4><div className="timeline-points">{item.points.map((p) => <p key={p}>+ {p}</p>)}</div></div></article>)}
           </div>
@@ -523,8 +545,9 @@ function App() {
 
         <section className="cert-section">
           <div className="section-kicker"><span>06 — CERTIFICATIONS</span><span>LEARNING IN PUBLIC</span></div>
-          <div className="credential-marquee"><div className="marquee-track">{['AZ-900', 'OCI FOUNDATIONS', 'CYBERSECURITY', 'MACHINE LEARNING', 'AZ-900', 'OCI FOUNDATIONS', 'CYBERSECURITY', 'MACHINE LEARNING'].map((x, i) => <span key={i}>{x} <i>✦</i></span>)}</div></div>
+          <div className="credential-marquee"><div className="marquee-track">{['AWS CLOUD PRACTITIONER', 'AZ-900', 'OCI FOUNDATIONS', 'CYBERSECURITY', 'MACHINE LEARNING', 'AWS CLOUD PRACTITIONER', 'AZ-900', 'OCI FOUNDATIONS', 'CYBERSECURITY', 'MACHINE LEARNING'].map((x, i) => <span key={i}>{x} <i>✦</i></span>)}</div></div>
           <div className="cert-grid" data-reveal>
+            <div><span>AMAZON WEB SERVICES</span><strong>Cloud Practitioner</strong><small>CLF-C02</small></div>
             <div><span>MICROSOFT</span><strong>Azure Fundamentals</strong><small>AZ-900</small></div>
             <div><span>ORACLE</span><strong>Cloud Infrastructure</strong><small>Foundations Associate</small></div>
             <div><span>HCL SOFTWARE</span><strong>Cybersecurity</strong><small>Training & Certification</small></div>
@@ -537,7 +560,7 @@ function App() {
           <div className="contact-inner" data-reveal>
             <span className="mini-label">07 — CONTACT</span>
             <h2>Ready for<br /><em>what's next?</em></h2>
-            <p>I’m open to Software Engineering, Cloud, DevOps and infrastructure-focused opportunities.</p>
+            <p>I’m interested in cloud engineering, DevOps, cloud operations, automation and infrastructure-focused opportunities.</p>
             <div className="contact-actions"><a className="button button--solid" href={`mailto:${profile.email}`}>Email me ↗</a><a className="button button--ghost button--resume" href="/resume.pdf" download="Uday-Kumar-B-Resume.pdf">Download resume ↓</a><a className="button button--ghost" href={profile.github} target="_blank" rel="noreferrer">GitHub ↗</a><a className="button button--ghost" href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a><a className="button button--ghost button--social" href={profile.whatsapp} target="_blank" rel="noreferrer">WhatsApp ↗</a><a className="button button--ghost" href={profile.instagram} target="_blank" rel="noreferrer">Instagram ↗</a></div>
           </div>
         </section>
