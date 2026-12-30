@@ -326,16 +326,17 @@ const projects = [
 
 
 const experiences = [
-  { year: '2025 → NOW', company: 'KODS Technologies', role: 'DevOps Intern', points: ['Jenkins + Git CI/CD workflows', 'Docker containerization on Linux', 'Terraform provisioning + shell automation', 'AWS microservices deployment', 'Kubernetes orchestration for containerized workloads'] },
-  { year: 'FEB → AUG 2025', company: 'Visionet Systems', role: 'CloudOps Intern', points: ['Enterprise cloud operations exposure', 'AWS + Microsoft Azure architecture', 'Deployment models + ITIL concepts', 'Cloud engineering foundation'] },
-  { year: 'OCT → NOV 2023', company: 'IBM', role: 'Cybersecurity Intern', points: ['Secure computing principles', 'Threats, malware + attack vectors', 'Enterprise security practices', 'Security-first approach to IT systems'] }
+  { year: 'DEC 2026 → NOW', company: 'Pronative AI', role: 'Associate Cloud Engineer Intern', points: ['Managed Entra ID user lifecycle, RBAC, Conditional Access and M365 licensing', 'Monitored AWS/Azure subscriptions and reconciled vendor billing invoices', 'Built Power Automate workflows with Microsoft Graph API and Freshservice–Teams alerts', 'Administered SharePoint IT asset portal, Microsoft Lists and hardware inventory', 'Performed manual and functional QA for Copilot Labs; documented issues for triage'] },
+  { year: 'NOV 2025 → SEP 2026', company: 'KODS Technologies', role: 'DevOps Intern', points: ['Built and maintained Jenkins + Git CI/CD workflows', 'Containerized applications with Docker on Linux', 'Provisioned cloud infrastructure using Terraform and shell scripting', 'Supported application deployments across AWS and Azure environments'] },
+  { year: 'FEB → AUG 2025', company: 'Visionet Systems', role: 'CloudOps Intern', points: ['Worked alongside enterprise cloud operations teams', 'Explored AWS and Microsoft Azure services and cloud architecture', 'Learned deployment models, ITIL concepts and cloud service operations', 'Built a foundation in enterprise CloudOps and software delivery practices'] },
+  { year: 'OCT → NOV 2023', company: 'IBM', role: 'Cybersecurity Intern', points: ['Studied cybersecurity fundamentals and secure computing principles', 'Explored cybercrime, malware, viruses and common attack vectors', 'Learned prevention practices and foundational security concepts'] }
 ];
 
 const skills = [
-  { title: 'CLOUD', items: ['AWS', 'Microsoft Azure', 'EC2', 'S3', 'IAM', 'VPC', 'RDS', 'CloudWatch', 'Auto Scaling', 'ELB'] },
-  { title: 'DEVOPS', items: ['Git', 'GitHub Actions', 'Jenkins', 'Docker', 'Kubernetes', 'Terraform', 'Ansible'] },
-  { title: 'MONITORING', items: ['Prometheus', 'Grafana'] },
-  { title: 'CODE', items: ['Python', 'Java', 'C', 'Bash', 'MySQL', 'Linux'] }
+  { title: 'CLOUD PLATFORMS', items: ['AWS', 'Microsoft Azure', 'EC2', 'S3', 'IAM', 'VPC', 'EBS', 'RDS', 'CloudWatch', 'Cost Explorer', 'WorkSpaces', 'Lambda', 'EventBridge', 'Azure VMs', 'Blob Storage', 'VNet', 'Azure SQL', 'Azure Monitor', 'VM Scale Sets', 'Azure Load Balancer', 'AI Foundry'] },
+  { title: 'DEVOPS & AUTOMATION', items: ['Git', 'GitHub Actions', 'Jenkins', 'Docker', 'Kubernetes', 'Terraform', 'Ansible', 'Power Automate', 'Bash', 'Python'] },
+  { title: 'IDENTITY, M365 & IT OPS', items: ['Microsoft Entra ID', 'RBAC', 'Conditional Access', 'User Lifecycle', 'Microsoft 365 Admin Center', 'SharePoint', 'Microsoft Lists', 'Microsoft Graph API', 'Freshservice ITSM', 'IT Asset Management', 'QA Testing'] },
+  { title: 'MONITORING, DATA & SYSTEMS', items: ['Prometheus', 'Grafana', 'Azure Monitor', 'CloudWatch', 'MySQL', 'Linux', 'Java'] }
 ];
 
 function App() {
