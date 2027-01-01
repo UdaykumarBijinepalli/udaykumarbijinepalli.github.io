@@ -4,7 +4,7 @@ import './styles.css';
 
 const profile = {
   name: 'UDAY KUMAR B',
-  role: 'Associate Cloud Engineer Intern',
+  role: 'Associate Cloud Engineer',
   focus: 'Cloud Engineering • DevOps • M365 Automation',
   email: 'udaybijinepalli@gmail.com',
   linkedin: 'https://www.linkedin.com/in/udaybiji/',
@@ -326,7 +326,7 @@ const projects = [
 
 
 const experiences = [
-  { year: 'DEC 2026 → NOW', company: 'Pronative AI', role: 'Associate Cloud Engineer Intern', points: ['Managed Entra ID user lifecycle, RBAC, Conditional Access and M365 licensing', 'Monitored AWS/Azure subscriptions and reconciled vendor billing invoices', 'Built Power Automate workflows with Microsoft Graph API and Freshservice–Teams alerts', 'Administered SharePoint IT asset portal, Microsoft Lists and hardware inventory', 'Performed manual and functional QA for Copilot Labs; documented issues for triage'] },
+  { year: 'DEC 2026 → NOW', company: 'Pronative AI', role: 'Associate Cloud Engineer', points: ['Managed Entra ID user lifecycle, RBAC, Conditional Access and M365 licensing', 'Monitored AWS/Azure subscriptions and reconciled vendor billing invoices', 'Built Power Automate workflows with Microsoft Graph API and Freshservice–Teams alerts', 'Administered SharePoint IT asset portal, Microsoft Lists and hardware inventory', 'Performed manual and functional QA for Copilot Labs; documented issues for triage'] },
   { year: 'NOV 2025 → SEP 2026', company: 'KODS Technologies', role: 'DevOps Intern', points: ['Built and maintained Jenkins + Git CI/CD workflows', 'Containerized applications with Docker on Linux', 'Provisioned cloud infrastructure using Terraform and shell scripting', 'Supported application deployments across AWS and Azure environments'] },
   { year: 'FEB → AUG 2025', company: 'Visionet Systems', role: 'CloudOps Intern', points: ['Worked alongside enterprise cloud operations teams', 'Explored AWS and Microsoft Azure services and cloud architecture', 'Learned deployment models, ITIL concepts and cloud service operations', 'Built a foundation in enterprise CloudOps and software delivery practices'] },
   { year: 'OCT → NOV 2023', company: 'IBM', role: 'Cybersecurity Intern', points: ['Studied cybersecurity fundamentals and secure computing principles', 'Explored cybercrime, malware, viruses and common attack vectors', 'Learned prevention practices and foundational security concepts'] }
@@ -462,7 +462,7 @@ function App() {
           <HeroSystemVisual />
           <div className="hero-meta">
             <span>BENGALURU, INDIA</span>
-            <span>ASSOCIATE CLOUD ENGINEER INTERN</span>
+            <span>ASSOCIATE CLOUD ENGINEER</span>
             <span>SCROLL TO EXPLORE ↓</span>
           </div>
           <div className="hero-copy">
@@ -480,7 +480,7 @@ function App() {
           <div className="section-kicker"><span>01 — ABOUT</span><span>THE ENGINEER BEHIND THE SYSTEMS</span></div>
           <div className="about-grid">
             <div className="portrait-wrap" data-reveal><div className="portrait-glow" /><img src="/assets/uday-profile.png" alt="Portrait of Uday Kumar B" /><div className="portrait-caption"><span>UDAY KUMAR B</span><span>BENGALURU / IN</span></div></div>
-            <div className="about-copy" data-reveal><span className="mini-label">A LITTLE CONTEXT</span><h2>Curious by default.<br /><em>Hands-on by choice.</em></h2><p>I’m an Associate Cloud Engineer Intern at Pronative AI, working across cloud operations, identity and Microsoft 365 administration, workflow automation, IT operations and QA. My earlier internships at KODS Technologies, Visionet Systems and IBM built my foundation in DevOps, CloudOps and cybersecurity.</p><div className="about-college"><span>EDUCATION</span><strong>New Horizon College of Engineering</strong><small>B.E. — Information Science and Engineering</small></div><div className="about-stats"><div><strong>8.35</strong><span>CGPA / 10</span></div><div><strong>2021–25</strong><span>B.E. / ISE</span></div><div><strong>4</strong><span>INTERNSHIPS</span></div><div><strong>14</strong><span>PROJECTS BUILT</span></div></div></div>
+            <div className="about-copy" data-reveal><span className="mini-label">A LITTLE CONTEXT</span><h2>Curious by default.<br /><em>Hands-on by choice.</em></h2><p>I’m an Associate Cloud Engineer at Pronative AI, working across cloud operations, identity and Microsoft 365 administration, workflow automation, IT operations and QA. My earlier internships at KODS Technologies, Visionet Systems and IBM built my foundation in DevOps, CloudOps and cybersecurity.</p><div className="about-college"><span>EDUCATION</span><strong>New Horizon College of Engineering</strong><small>B.E. — Information Science and Engineering</small></div><div className="about-stats"><div><strong>8.35</strong><span>CGPA / 10</span></div><div><strong>2021–25</strong><span>B.E. / ISE</span></div><div><strong>4</strong><span>INTERNSHIPS</span></div><div><strong>14</strong><span>PROJECTS BUILT</span></div></div></div>
           </div>
         </section>
 
